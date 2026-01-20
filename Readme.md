@@ -1,13 +1,8 @@
 ###hello###
 
-hello get you start to enter new math python world. start it everyday ;
+Welcome to a new world of math and Python! This channel will share OpenCV and Python image processing techniques, with daily updates tailored for complete beginners in programming.
 
-this channel gonna show OpenCV and python image solve tech.
-
-and gonna update every day,I start it with python beginner/and code beginner;
-
-my maintance  is be how to be a Industerial Designer;product devloper
-
+My ultimate career goal is to become an Industrial Designer and Product Developer.
 
 
 
